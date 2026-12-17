@@ -1,7 +1,0 @@
-{
-  "name": "tpick-designs-site",
-  "private": true,
-  "scripts": {
-    "build": "node build.js"
-  }
-}
