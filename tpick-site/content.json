@@ -1,0 +1,466 @@
+{
+  "clients": [
+    {
+      "id": "c2",
+      "name": "LuigiToan",
+      "subs": "409k",
+      "avatar": "/images/73fb3a2eef6887593f80cba6b5914ed3.jpg",
+      "handle": "@LuigiToan",
+      "link": "https://www.youtube.com/@LuigiToan"
+    },
+    {
+      "id": "c3",
+      "name": "Only_A_Squid",
+      "subs": "335k",
+      "avatar": "",
+      "handle": "@OnlyASquid",
+      "link": "https://www.youtube.com/@OnlyASquid"
+    },
+    {
+      "id": "c1",
+      "name": "Evourai",
+      "subs": "224k",
+      "avatar": "/images/a238f6d46041e7af4afb220543445738.jpg",
+      "link": "https://www.youtube.com/@Evourai",
+      "handle": "@Evourai"
+    },
+    {
+      "id": "xh9ziidr",
+      "name": "WyLL",
+      "handle": "@wyll_",
+      "link": "https://www.youtube.com/@wyll_",
+      "subs": "292k",
+      "avatar": "/images/7ef4f5c74b5717022197f42543955e56.jpg"
+    },
+    {
+      "id": "xy2x71qv",
+      "name": "TheoBaldTheBird",
+      "handle": "@TheobaldTheBird",
+      "link": "https://www.youtube.com/@TheobaldTheBird",
+      "subs": "931k",
+      "avatar": "/images/696f507b282ba3f36082511545891cf8.jpg"
+    },
+    {
+      "id": "xo86o0jv",
+      "name": "Lomedy",
+      "handle": "@Lomedy",
+      "link": "https://www.youtube.com/@Lomedy",
+      "subs": "451k",
+      "avatar": "/images/50fffb048b6d6652ba699d83dc7e9ae5.jpg"
+    },
+    {
+      "id": "c5",
+      "name": "Twirps",
+      "subs": "106k",
+      "avatar": "/images/2b4dda7e7e53a2497147843825e5aa08.jpg",
+      "handle": "@Twirps",
+      "link": "https://www.youtube.com/@Twirps"
+    },
+    {
+      "id": "c6",
+      "name": "Epaxial",
+      "subs": "181k",
+      "avatar": "/images/5e74586a8325687d928a451da78ebfdb.jpg",
+      "link": "https://www.youtube.com/@EpaxialYT",
+      "handle": "@EpaxialYT"
+    },
+    {
+      "id": "c4",
+      "name": "AiroKun",
+      "subs": "136k",
+      "avatar": "",
+      "handle": "@AiroKunn",
+      "link": "https://www.youtube.com/@AiroKunn"
+    },
+    {
+      "id": "x8rhz5v8",
+      "name": "Jysq",
+      "handle": "@JysqYT",
+      "link": "https://www.youtube.com/@JysqYT",
+      "subs": "667k",
+      "avatar": "/images/691837f60515a96279527ea9f5807f95.jpg"
+    },
+    {
+      "id": "x36pwa8y",
+      "name": "Avoma",
+      "handle": "@Avoma",
+      "link": "https://www.youtube.com/@Avoma",
+      "subs": "221k",
+      "avatar": "/images/08bf93ead0683a00d3b025846fad4e7a.jpg"
+    },
+    {
+      "id": "xs3zxj5h",
+      "name": "InfamousJJ",
+      "handle": "@InfamousJJ",
+      "link": "https://www.youtube.com/@InfamousJJ",
+      "subs": "390k",
+      "avatar": "/images/2dfd40417f3135f49ae053897d1984e3.jpg"
+    },
+    {
+      "id": "xa5vdjyq",
+      "name": "Slushly",
+      "handle": "@Slushly",
+      "link": "https://www.youtube.com/@Slushly",
+      "subs": "189k",
+      "avatar": "/images/29fda36f6f9b44666d3cf2d45279d242.jpg"
+    },
+    {
+      "id": "xo8q6xi3",
+      "name": "ExtraExtroverted",
+      "handle": "@extraextroverted",
+      "link": "https://www.youtube.com/@extraextroverted",
+      "subs": "30.7k",
+      "avatar": "/images/439b4af1be04ba2e9c63918bdb1f1250.jpg"
+    },
+    {
+      "id": "x510wmgd",
+      "name": "Cypro",
+      "handle": "@cyproh",
+      "link": "https://www.youtube.com/@cyproh",
+      "subs": "106k",
+      "avatar": "/images/284eb5ef0c53d951c0fe0f871a1cc92a.jpg"
+    },
+    {
+      "id": "xt1791g0",
+      "name": "Mino",
+      "handle": "@Minotaurmc",
+      "link": "https://www.youtube.com/@Minotaurmc",
+      "subs": "84.8k",
+      "avatar": ""
+    },
+    {
+      "id": "xnmpdqqk",
+      "name": "Pool",
+      "handle": "@PoolPis5er",
+      "link": "https://www.youtube.com/@PoolPis5er",
+      "subs": "36.6k",
+      "avatar": "/images/666bb13b2fc499b41aefb8ff74126dfd.jpg"
+    },
+    {
+      "id": "x0zb3gjj",
+      "name": "Frediii",
+      "handle": "@frediiiYT",
+      "link": "https://www.youtube.com/@frediiiYT",
+      "subs": "97.4k",
+      "avatar": ""
+    },
+    {
+      "id": "xl2m9dyl",
+      "name": "SeoSibe",
+      "handle": "@SeoSibe",
+      "link": "https://www.youtube.com/@SeoSibe",
+      "subs": "58.1k",
+      "avatar": "/images/73bd358a30c4a8aef67221bcdef51260.jpg"
+    },
+    {
+      "id": "xsu5ww25",
+      "name": "Swegfy",
+      "handle": "@swegfy",
+      "link": "https://www.youtube.com/@swegfy",
+      "subs": "43.5k",
+      "avatar": "/images/5a362db874d86b50ce0367d174a38484.jpg"
+    },
+    {
+      "id": "xmczb38j",
+      "name": "PierceTRV",
+      "handle": "@PierceTRV",
+      "link": "https://www.youtube.com/@PierceTRV",
+      "subs": "85.7k",
+      "avatar": "/images/1ce21d71608347f5875a0b48b2e70f03.jpg"
+    },
+    {
+      "id": "xohtkzwp",
+      "name": "Evpark",
+      "handle": "@Evpark",
+      "link": "https://www.youtube.com/@Evpark",
+      "subs": "32.3k",
+      "avatar": "/images/0beb8bf78faa037f495f20c189e1e8cc.jpg"
+    },
+    {
+      "id": "xfemxm2x",
+      "name": "DenserRumble",
+      "handle": "@DenserRumble",
+      "link": "https://www.youtube.com/@DenserRumble",
+      "subs": "45.2k",
+      "avatar": "/images/87a750394ecf2c6e9fb8d5e1cc96413b.jpg"
+    },
+    {
+      "id": "x6v3eonq",
+      "name": "ThatMidnight",
+      "handle": "@ThatMidnight",
+      "link": "https://www.youtube.com/@ThatMidnight",
+      "subs": "120k",
+      "avatar": "/images/4516100103c1da74be45b1e4001776d0.jpg"
+    }
+  ],
+  "work": [
+    {
+      "id": "xj2wh5q1",
+      "title": "New thumbnail",
+      "client": "LuigiToan",
+      "video": "",
+      "creator": "",
+      "views": "",
+      "img": "/images/89a6fb52382c01e9da2559952f68c9d8.jpg"
+    },
+    {
+      "id": "xbofougg",
+      "title": "New thumbnail",
+      "client": "LuigiToan",
+      "video": "",
+      "creator": "",
+      "views": "",
+      "img": ""
+    },
+    {
+      "id": "x64au1fk",
+      "title": "New thumbnail",
+      "client": "Evourai",
+      "video": "",
+      "creator": "",
+      "views": "",
+      "img": "/images/8a7df9a6f811cff2b01e1c43c0a6034a.jpg"
+    },
+    {
+      "id": "xf1bqdnh",
+      "title": "New thumbnail",
+      "client": "Evourai",
+      "video": "",
+      "creator": "",
+      "views": "",
+      "img": "/images/5977eeb2d9566e897d22aeb209c03e51.jpg"
+    },
+    {
+      "id": "xtyt7bg9",
+      "title": "New thumbnail",
+      "client": "Evourai",
+      "video": "",
+      "creator": "",
+      "views": "",
+      "img": ""
+    },
+    {
+      "id": "w3",
+      "title": "This Phone Changed Everything",
+      "client": "Only_A_Squid",
+      "video": "",
+      "img": "",
+      "creator": "",
+      "views": ""
+    },
+    {
+      "id": "w2",
+      "title": "The Worst Day of My Life",
+      "client": "LuigiToan",
+      "video": "",
+      "img": "/images/450ea8cc49ee053b0c4e77abb9cebd92.jpg",
+      "creator": "",
+      "views": ""
+    },
+    {
+      "id": "w1",
+      "title": "I Built a House in 24 Hour",
+      "client": "Evourai",
+      "video": "https://www.youtube.com/watch?v=-3Rhae_R368&t=789s",
+      "img": "",
+      "creator": "",
+      "views": ""
+    },
+    {
+      "id": "w6",
+      "title": "Episode 42: The Truth",
+      "client": "Epaxial",
+      "video": "",
+      "img": "/images/7270ca4f0116a6c58b65aa3d1a35377a.jpg",
+      "creator": "",
+      "views": ""
+    },
+    {
+      "id": "w9",
+      "title": "Is It Worth It?",
+      "client": "Only_A_Squid",
+      "video": "",
+      "img": "/images/7ffcd6413af8e194b72b1a54dd51a53e.jpg",
+      "creator": "",
+      "views": ""
+    },
+    {
+      "id": "xu3oho3l",
+      "title": "New thumbnail",
+      "client": "Evourai",
+      "video": "",
+      "creator": "",
+      "views": "",
+      "img": "/images/740ea519dcd12e29acbde3979eff2bdb.jpg"
+    },
+    {
+      "id": "w8",
+      "title": "A Week in Tokyo",
+      "client": "LuigiToan",
+      "video": "",
+      "img": "/images/1ba7ce649ec63238cc3a93fcdb4030bd.jpg",
+      "creator": "",
+      "views": ""
+    },
+    {
+      "id": "w4",
+      "title": "30 Days, Zero Excuses",
+      "client": "AiroKun",
+      "video": "",
+      "img": "",
+      "creator": "",
+      "views": ""
+    },
+    {
+      "id": "x3yxoyhv",
+      "title": "New thumbnail",
+      "client": "Evourai",
+      "video": "",
+      "creator": "",
+      "views": "",
+      "img": "/images/4ed5311d95258312cfc0e1d5dd7fa495.jpg"
+    },
+    {
+      "id": "w7",
+      "title": "Hardcore Survival Finale",
+      "client": "Evourai",
+      "video": "",
+      "img": "",
+      "creator": "",
+      "views": ""
+    },
+    {
+      "id": "xrk1uqg3",
+      "title": "New thumbnail",
+      "client": "Evourai",
+      "video": "",
+      "creator": "",
+      "views": "",
+      "img": ""
+    },
+    {
+      "id": "xemybrhl",
+      "title": "New thumbnail",
+      "client": "Evourai",
+      "video": "",
+      "creator": "",
+      "views": "",
+      "img": "/images/6b6cefab907969a59078562e161c1828.jpg"
+    },
+    {
+      "id": "xjhb1wj6",
+      "title": "New thumbnail",
+      "client": "Evourai",
+      "video": "",
+      "creator": "",
+      "views": "",
+      "img": "/images/6809c69d20334c3ac9e65d2d37adf4f2.jpg"
+    },
+    {
+      "id": "x1qjwb4r",
+      "title": "New thumbnail",
+      "client": "Evourai",
+      "video": "",
+      "creator": "",
+      "views": "",
+      "img": ""
+    },
+    {
+      "id": "xavzxnjn",
+      "title": "New thumbnail",
+      "client": "Evourai",
+      "video": "",
+      "creator": "",
+      "views": "",
+      "img": ""
+    },
+    {
+      "id": "w5",
+      "title": "Learn Anything Faster",
+      "client": "Twirps",
+      "video": "",
+      "img": "/images/7eb954fd603613ea2fff57f8ea222889.jpg",
+      "creator": "",
+      "views": ""
+    },
+    {
+      "id": "x14xqk0t",
+      "title": "New thumbnail",
+      "client": "LuigiToan",
+      "video": "",
+      "creator": "",
+      "views": "",
+      "img": "/images/a61913d9220b9525adb8c5165c47ce5a.jpg"
+    },
+    {
+      "id": "xnt2lkok",
+      "title": "New thumbnail",
+      "client": "LuigiToan",
+      "video": "",
+      "creator": "",
+      "views": "",
+      "img": "/images/75cc89da913ac928432fe9fd8708319d.jpg"
+    }
+  ],
+  "pricing": [
+    {
+      "tier": "Easy",
+      "price": "$50–$80",
+      "img": ""
+    },
+    {
+      "tier": "Medium",
+      "price": "$80–$110",
+      "img": ""
+    },
+    {
+      "tier": "Hard",
+      "price": "$110–$150",
+      "img": ""
+    }
+  ],
+  "shop": [
+    {
+      "name": "Example PSD 1",
+      "price": "$10",
+      "link": "",
+      "img": ""
+    },
+    {
+      "name": "Example PSD 2",
+      "price": "$15",
+      "link": "",
+      "img": ""
+    },
+    {
+      "name": "Example PSD 3",
+      "price": "$20",
+      "link": "",
+      "img": ""
+    }
+  ],
+  "sections": {
+    "stats": true,
+    "clients": true,
+    "work": true,
+    "ba": true,
+    "process": true,
+    "reviews": true,
+    "faq": true,
+    "contact": true,
+    "pricing": true,
+    "shop": true
+  },
+  "images": {
+    "baBefore": "/images/80090c4e329d75a1c4c007a14ece88de.jpg",
+    "baAfter": "/images/d151de9b5b8a629035756d085261461d.jpg",
+    "procTpick": "/images/46c02793876ce855efbfcf1fbf1c068c.png",
+    "procClient": "/images/d4f012572a979dde46e30fd4af92bfa9.jpg",
+    "procRef": "/images/33b98cad269fe8ce59a3ef64c47ebb40.jpg",
+    "procSk1": "/images/9c62b953f9e75479d99f83b9d0d39a08.jpg",
+    "procSk2": "/images/1710c1ce5e23d072fe6e18556e6d4db7.jpg",
+    "procSk3": "/images/c5673e73401f6dbc5fb784bbe72b93e7.jpg",
+    "procProgress": "",
+    "procFinal": ""
+  }
+}
